@@ -57,7 +57,7 @@ final class ListRow
     /** @var array{label: string|\Stringable, tone: string}|null Badge under the value, or null. */
     public ?array $badge = null;
 
-    /** Navigation chevron (only shown with href). */
+    /** Navigation chevron (only shown with href, and never on a row with swipe actions). */
     public bool $chevron = true;
 
     /** Swipe actions, empty by default. */

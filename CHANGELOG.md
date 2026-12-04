@@ -4,6 +4,14 @@ All notable changes to this project are documented in this file. The format is b
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 0.5.1 - 2026-12-04
+
+### Fixed
+
+- `ListRow` no longer renders its chevron when the row has swipe actions: the "Actions"
+  button already sits on the trailing edge, and the two together truncated the title on a
+  phone.
+
 ## 0.5.0 - 2026-11-22
 
 Audit against the modern web platform guides: native dialogs, swipe actions without

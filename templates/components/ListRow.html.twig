@@ -43,7 +43,9 @@
                 {% endif %}
             </span>
         {% endif %}
-        {% if chevron and href %}
+        {# No chevron on a swipeable row: the "Actions" button already takes the trailing
+           edge, and both together truncate the title on a phone. #}
+        {% if chevron and href and not swipeable %}
             <span class="rm-mnb-icon rm-mnb-icon--chevron rm-mnb-list-row__chevron" aria-hidden="true"></span>
         {% endif %}
     {% if href %}</a>{% else %}</div>{% endif %}

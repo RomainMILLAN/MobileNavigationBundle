@@ -94,6 +94,15 @@ final class ListRowTest extends ComponentTestCase
     }
 
     #[Test]
+    public function it_should_not_render_the_chevron_on_a_swipeable_row(): void
+    {
+        $row = $this->renderComponent('ListRow', ['title' => 'Groceries', 'href' => '/transactions/1', 'swipe' => $this->swipe()])->filter('.rm-mnb-list-row');
+
+        self::assertCount(0, $row->filter('.rm-mnb-list-row__chevron'));
+        self::assertCount(1, $row->filter('button.rm-mnb-swipe__toggle'));
+    }
+
+    #[Test]
     public function it_should_mount_the_swipe_actions_controller_without_value(): void
     {
         $row = $this->renderComponent('ListRow', ['title' => 'Groceries', 'swipe' => $this->swipe()])->filter('.rm-mnb-list-row');
